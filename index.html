@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EVERORA | Meet. Connect. Explore.</title>
+  <meta name="description" content="EVERORA is a meetup and connection platform for adults.">
+  <meta name="theme-color" content="#060407">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Without JavaScript, skip the splash and show the placeholder. -->
+  <noscript>
+    <style>
+      .splash { display: none; }
+      .landing { opacity: 1; visibility: visible; transform: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- Background light (decorative) -->
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb--rose"></span>
+    <span class="orb orb--blush"></span>
+    <span class="orb orb--plum"></span>
+  </div>
+
+  <!-- ========== Startup screen ========== -->
+  <section class="splash" id="splash" aria-label="EVERORA is starting">
+    <div class="glass">
+
+      <!-- Logo mark: two petals meet to form a V, with a spark between them -->
+      <svg class="mark" viewBox="0 0 240 200" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="petal-rose" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff9cca"/>
+            <stop offset="0.5" stop-color="#ff3d94"/>
+            <stop offset="1" stop-color="#a80f5b"/>
+          </linearGradient>
+          <linearGradient id="petal-pearl" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/>
+            <stop offset="0.55" stop-color="#ffd3e7" stop-opacity="0.62"/>
+            <stop offset="1" stop-color="#ff6fb0" stop-opacity="0.38"/>
+          </linearGradient>
+          <path id="petal" d="M0 0C-48-34-50-108 0-156C50-108 48-34 0 0Z"/>
+        </defs>
+
+        <g class="petal petal--left">
+          <g transform="translate(120 176) rotate(-31) translate(0 8)">
+            <use href="#petal" fill="url(#petal-rose)" stroke="#ffc2dc" stroke-opacity="0.75" stroke-width="1.2"/>
+            <path d="M-6-137C-35-105-38-69-23-41" fill="none" stroke="#fff" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="petal petal--right">
+          <g transform="translate(120 176) rotate(31) translate(0 8)">
+            <use href="#petal" fill="url(#petal-pearl)" stroke="#fff" stroke-opacity="0.8" stroke-width="1.2"/>
+            <path d="M6-137C35-105 38-69 23-41" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <path class="spark" fill="#fff" d="M120 22Q123 45 146 48Q123 51 120 74Q117 51 94 48Q117 45 120 22Z"/>
+      </svg>
+
+      <!-- Wordmark: custom vector lettering, so no web font is needed -->
+      <h1 class="brand">
+        <span class="sr-only">EVERORA</span>
+        <svg class="wordmark" viewBox="-6 -6 694 112" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="word-shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100">
+              <stop offset="0" stop-color="#ffffff"/>
+              <stop offset="0.55" stop-color="#fff4f9"/>
+              <stop offset="1" stop-color="#ff9cca"/>
+            </linearGradient>
+          </defs>
+          <g id="wordmark-letters" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M52 0H0V100H52M0 50H43"/>
+            <path d="M84 0L124 100L164 0"/>
+            <path d="M248 0H196V100H248M196 50H239"/>
+            <path d="M282 100V0H314A27 27 0 0 1 314 54H282M314 54L342 100"/>
+            <circle cx="424" cy="50" r="50"/>
+            <path d="M508 100V0H540A27 27 0 0 1 540 54H508M540 54L568 100"/>
+            <path d="M596 100L639 0L682 100M613 66H665"/>
+          </g>
+        </svg>
+      </h1>
+
+      <p class="tagline">Meet. Connect. Explore.</p>
+
+      <div class="loader">
+        <div class="loader__track" id="progress" role="progressbar"
+             aria-label="Loading EVERORA" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="loader__fill" id="progress-fill"></div>
+        </div>
+        <p class="loader__status" id="status" aria-live="polite">Setting the mood</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Placeholder landing screen (replace later) ========== -->
+  <main class="landing" id="landing" tabindex="-1" aria-hidden="true">
+    <div class="landing__panel">
+      <h2 class="brand">
+        <span class="sr-only">EVERORA</span>
+        <svg class="wordmark" viewBox="-6 -6 694 112" aria-hidden="true" focusable="false">
+          <use href="#wordmark-letters" stroke="#fff9fc"/>
+        </svg>
+      </h2>
+      <p>Our landing page is coming soon.</p>
+    </div>
+  </main>
+
+  <script src="js/splash.js"></script>
+</body>
+</html>
